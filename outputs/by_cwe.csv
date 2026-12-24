@@ -1,0 +1,13 @@
+cwe_group,pairs,silent_pct,median_gap
+Auth and access,1348,56.1,9.0
+Injection,1323,54.4,8.9
+Path traversal,895,54.4,9.3
+Request forgery,600,54.3,8.9
+Information leak,534,52.1,8.0
+Cross site scripting,1093,51.1,7.4
+Denial of service,1350,49.8,6.9
+Prototype pollution,469,47.5,5.4
+Deserialization,186,45.2,4.4
+Other,3763,42.8,4.1
+Unclassified,189,41.8,4.7
+Memory safety,611,22.1,2.1

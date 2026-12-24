@@ -1,0 +1,9 @@
+eco,severity,pairs,silent_pct,median_gap
+PyPI,LOW,692,24.7,0.1
+PyPI,MODERATE,2505,43.8,4.2
+PyPI,HIGH,2262,44.4,4.2
+PyPI,CRITICAL,562,51.2,7.4
+npm,LOW,452,52.0,7.7
+npm,MODERATE,2530,51.2,7.4
+npm,HIGH,2593,54.7,9.0
+npm,CRITICAL,765,54.6,10.0
